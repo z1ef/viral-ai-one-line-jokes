@@ -16,8 +16,8 @@ import { chmodSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 // The line (161 characters, limit 280). One sentence, one scene: the
-// assistant finishing sentences is a convenience until it finishes the
-// one sentence you most needed to say yourself — and gets there first.
+// assistant finishing sentences is handy until it finishes the one
+// sentence you most needed to say yourself — and gets there first.
 const JOKE =
   "My AI assistant finishes my sentences now, which is great — except yesterday it finished my apology to my wife before I'd figured out what I was apologizing for.";
 
